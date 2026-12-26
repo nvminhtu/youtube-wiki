@@ -1,0 +1,35 @@
+site_name: Wiki YouTube
+site_description: Ghi lại những gì học được về làm kênh và làm video YouTube
+site_url: https://nvminhtu.github.io/youtube-wiki/
+repo_url: https://github.com/nvminhtu/youtube-wiki
+repo_name: Sửa trên GitHub
+edit_uri: edit/main/docs/
+theme:
+  name: material
+  language: vi
+  icon: { logo: material/book-open-page-variant }
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: black
+      accent: red
+      toggle: { icon: material/weather-night, name: Chế độ tối }
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: black
+      accent: red
+      toggle: { icon: material/weather-sunny, name: Chế độ sáng }
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+    - content.action.edit
+extra_css:
+  - stylesheets/extra.css
+markdown_extensions:
+  - tables
+  - toc: { permalink: true }
+# Menu, danh sách bài ở trang chủ và wiki.json (app đọc) đều tự sinh từ phần đầu mỗi bài.
+hooks:
+  - hooks/wiki.py
