@@ -20,9 +20,8 @@ theme:
       accent: red
       toggle: { icon: material/weather-sunny, name: Chế độ sáng }
   features:
-    - navigation.sections
+    - toc.follow
     - navigation.top
-    - navigation.footer
     - search.highlight
     - content.action.edit
 extra_css:
@@ -30,6 +29,6 @@ extra_css:
 markdown_extensions:
   - tables
   - toc: { permalink: true }
-# Menu, danh sách bài ở trang chủ và wiki.json (app đọc) đều tự sinh từ phần đầu mỗi bài.
+# Xuất wiki.json cho app đọc.
 hooks:
   - hooks/wiki.py
