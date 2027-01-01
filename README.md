@@ -10,7 +10,12 @@ Cả wiki là **một trang**: `docs/index.md`.
 
 1. Mở `docs/index.md`, thêm ý vào đúng mục `##` đang có. Ý đã có thì sửa chỗ cũ, không viết lại lần hai.
 2. Chỉ thêm mục `##` mới khi không mục nào hợp. Mục lục tự sinh.
-3. Đổi ngày `cap_nhat` ở đầu file, commit vào `main`. GitHub tự build và đăng.
+3. Mục nào là bài học thì thêm một dòng vào `bai` ở đầu file:
+    - `id`: chữ thường không dấu, **không đổi về sau** vì app nhớ bài đã học theo `id`.
+    - `muc`: đúng tên mục `##`. Đổi tên mục thì đổi cả ở đây.
+    - `phut`: số phút đọc. `viec`: một việc để làm sau khi đọc.
+    - `mo`: trang mở trong app, để trống được. Các tên dùng được ghi ngay trên danh sách.
+4. Đổi ngày `cap_nhat` ở đầu file, commit vào `main`. GitHub tự build và đăng.
 
 ## Lưu ý khi viết
 

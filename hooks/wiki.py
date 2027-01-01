@@ -8,6 +8,42 @@ from mkdocs.utils.meta import get_data
 
 # Cú pháp chỉ web hiểu, app không hiện được
 WEB_ONLY = re.compile(r"^\s*(!!!|\?\?\?|===|:::)", re.M)
+ID = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
+
+
+def split_sections(body):
+    """[(tên mục, chữ)], phần trước mục đầu có tên rỗng. Dòng ## trong khối code không tính."""
+    out, fence = [("", [])], False
+    for line in body.split("\n"):
+        if re.match(r"\s*```", line):
+            fence = not fence
+        m = None if fence else re.match(r"##\s+(.+?)\s*$", line)
+        if m:
+            out.append((m.group(1), []))
+        else:
+            out[-1][1].append(line)
+    return [(name, "\n".join(lines)) for name, lines in out]
+
+
+def read_lessons(meta, body):
+    """Danh sách `bai` ở đầu trang → bài học cho app. Sai thì dừng build."""
+    names = [name for name, _ in split_sections(body) if name]
+    lessons, ids, used = [], set(), set()
+    for b in meta.get("bai") or []:
+        lid, section, task = (str(b.get(k) or "").strip() for k in ("id", "muc", "viec"))
+        minutes = b.get("phut")
+        if not ID.fullmatch(lid):
+            raise PluginError(f"index.md: id bài '{lid}' chỉ được có chữ thường không dấu, số, gạch nối")
+        if lid in ids:
+            raise PluginError(f"index.md: trùng id bài '{lid}'")
+        if section in used or names.count(section) != 1:
+            raise PluginError(f"index.md: bài '{lid}' phải khớp đúng một mục ## tên '{section}'")
+        if not task or not isinstance(minutes, int) or minutes < 1:
+            raise PluginError(f"index.md: bài '{lid}' thiếu viec hoặc phut")
+        ids.add(lid)
+        used.add(section)
+        lessons.append({"id": lid, "section": section, "minutes": minutes, "task": task, "open": str(b.get("mo") or "")})
+    return lessons
 
 
 def on_post_build(config):
@@ -17,11 +53,21 @@ def on_post_build(config):
         raise PluginError(f"index.md: thiếu {', '.join(missing)} ở đầu trang")
     if WEB_ONLY.search(body):
         raise PluginError("index.md: có cú pháp !!! / ??? / === / ::: mà app không hiện được, dùng Markdown thường")
+    lessons = read_lessons(meta, body)
     # Ảnh đường dẫn tương đối → link đầy đủ để app tải được
     body = re.sub(r"(!\[[^\]]*\]\()(?!https?:)(?:\./)?", lambda m: m.group(1) + config["site_url"], body)
-    data = {"version": 2, "title": str(meta["title"]), "summary": str(meta["mo_ta"]), "updated": str(meta["cap_nhat"]), "body": body.strip()}
+    data = {"version": 3, "title": str(meta["title"]), "summary": str(meta["mo_ta"]), "updated": str(meta["cap_nhat"]), "body": body.strip(), "lessons": lessons}
     Path(config["site_dir"], "wiki.json").write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
 
 
 def on_page_markdown(markdown, page, config, files):
-    return f"{page.meta['mo_ta']} Cập nhật {page.meta['cap_nhat']}.\n\n{markdown}"
+    tasks = {x["section"]: x for x in read_lessons(page.meta, markdown)}
+    parts = []
+    for name, text in split_sections(markdown):
+        if name:
+            parts.append(f"## {name}\n{text.rstrip()}\n")
+            if name in tasks:
+                parts.append(f"**Việc làm:** {tasks[name]['task']}\n")
+        else:
+            parts.append(text)
+    return f"{page.meta['mo_ta']} Cập nhật {page.meta['cap_nhat']}.\n\n" + "\n".join(parts)
