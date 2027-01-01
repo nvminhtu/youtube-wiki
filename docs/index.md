@@ -1,28 +1,29 @@
 ---
 title: Wiki YouTube
-mo_ta: Học làm YouTube qua 10 bài ngắn, từ chọn ngách tới đọc số liệu. Mỗi bài có một việc để làm ngay.
+mo_ta: Học làm YouTube qua 10 bài ngắn, từ chọn ngách tới đọc số liệu. Mỗi bài có một việc để làm ngay và 5 câu trắc nghiệm.
 cap_nhat: 2027-01-01
 hide: [navigation]
 # Danh sách bài học. id giữ nguyên mãi (app nhớ bài đã học theo id). muc = đúng tên mục ## bên dưới.
+# icon = tên file trong docs/images/icons/, không kèm .svg. Câu trắc nghiệm của từng bài nằm ở quiz.yml.
 # mo = trang trong app Tube Radar: tim-ngach, kenh-nho, but-pha, soi-video, lam-phim, phim-cua-toi, kenh-cua-toi
 bai:
-  - { id: chon-ngach, muc: Chọn ngách, phut: 3, mo: tim-ngach, viec: "Viết một câu: kênh này cho ai, nói về chuyện gì, người xem nhận được gì." }
-  - { id: soi-doi-thu, muc: Soi kênh đối thủ, phut: 3, mo: kenh-nho, viec: "Chọn 3 kênh nhỏ đáng học. Mỗi kênh ghi một điều sẽ học và một điều sẽ làm khác." }
-  - { id: tim-y-tuong, muc: Tìm ý tưởng video, phut: 3, mo: but-pha, viec: "Ghi 10 ý tưởng, rồi chọn 1 ý để làm video đầu tiên." }
-  - { id: tieu-de-anh-bia, muc: Tiêu đề và ảnh bìa, phut: 3, mo: soi-video, viec: "Viết 3 tiêu đề cho ý tưởng đã chọn và phác ảnh bìa cho tiêu đề tốt nhất." }
-  - { id: kich-ban, muc: Kịch bản và 30 giây đầu, phut: 3, mo: lam-phim, viec: "Viết đoạn mở đầu, đọc to tới khi không còn câu nào vấp." }
-  - { id: storyboard, muc: Storyboard và nhân vật, phut: 3, mo: lam-phim, viec: "Lập danh sách cảnh và bộ mô tả nhân vật cho video đầu tiên." }
-  - { id: chin-buoc, muc: Làm video theo 9 bước, phut: 2, mo: lam-phim, viec: "Làm một bản dựng xem được từ đầu tới cuối, chưa cần đẹp." }
-  - { id: giao-viec-ai, muc: Giao việc cho AI, phut: 3, mo: lam-phim, viec: "Dán kịch bản vào mẫu bên trên, cho AI chỉ ra các câu làm chậm câu chuyện." }
-  - { id: soat-truoc-dang, muc: Soát trước khi đăng, phut: 2, mo: phim-cua-toi, viec: "Chấm bản dựng theo 7 yếu tố, sửa mục đầu tiên chưa ổn rồi mới đăng." }
-  - { id: doc-so-lieu, muc: "Đọc số liệu, làm video sau", phut: 3, mo: kenh-cua-toi, viec: "Ghi một điều sẽ thử ở video sau và lý do chọn điều đó." }
+  - { id: chon-ngach, icon: chon-ngach, muc: Chọn ngách, phut: 3, mo: tim-ngach, viec: "Viết một câu: kênh này cho ai, nói về chuyện gì, người xem nhận được gì." }
+  - { id: soi-doi-thu, icon: soi-doi-thu, muc: Soi kênh đối thủ, phut: 3, mo: kenh-nho, viec: "Chọn 3 kênh nhỏ đáng học. Mỗi kênh ghi một điều sẽ học và một điều sẽ làm khác." }
+  - { id: tim-y-tuong, icon: tim-y-tuong, muc: Tìm ý tưởng video, phut: 3, mo: but-pha, viec: "Ghi 10 ý tưởng, rồi chọn 1 ý để làm video đầu tiên." }
+  - { id: tieu-de-anh-bia, icon: tieu-de-anh-bia, muc: Tiêu đề và ảnh bìa, phut: 3, mo: soi-video, viec: "Viết 3 tiêu đề cho ý tưởng đã chọn và phác ảnh bìa cho tiêu đề tốt nhất." }
+  - { id: kich-ban, icon: kich-ban, muc: Kịch bản và 30 giây đầu, phut: 3, mo: lam-phim, viec: "Viết đoạn mở đầu, đọc to tới khi không còn câu nào vấp." }
+  - { id: storyboard, icon: storyboard, muc: Storyboard và nhân vật, phut: 3, mo: lam-phim, viec: "Lập danh sách cảnh và bộ mô tả nhân vật cho video đầu tiên." }
+  - { id: chin-buoc, icon: chin-buoc, muc: Làm video theo 9 bước, phut: 2, mo: lam-phim, viec: "Làm một bản dựng xem được từ đầu tới cuối, chưa cần đẹp." }
+  - { id: giao-viec-ai, icon: giao-viec-ai, muc: Giao việc cho AI, phut: 3, mo: lam-phim, viec: "Dán kịch bản vào mẫu bên trên, cho AI chỉ ra các câu làm chậm câu chuyện." }
+  - { id: soat-truoc-dang, icon: soat-truoc-dang, muc: Soát trước khi đăng, phut: 2, mo: phim-cua-toi, viec: "Chấm bản dựng theo 7 yếu tố, sửa mục đầu tiên chưa ổn rồi mới đăng." }
+  - { id: doc-so-lieu, icon: doc-so-lieu, muc: "Đọc số liệu, làm video sau", phut: 3, mo: kenh-cua-toi, viec: "Ghi một điều sẽ thử ở video sau và lý do chọn điều đó." }
 ---
 
 ## Điều cần nhớ trước
 
 Đừng mở công cụ tạo video trước. Hãy bắt đầu từ câu chuyện và cách kể nó bằng hình. AI tạo được hình đẹp, chuyển động mượt, giọng đọc tốt, nhưng ghép lại chưa chắc thành video hay.
 
-Học lần lượt từ trên xuống thì mỗi bài dùng lại kết quả của bài trước. Cuối bài có một việc, làm xong hãy sang bài sau.
+Học lần lượt từ trên xuống thì mỗi bài dùng lại kết quả của bài trước. Cuối bài có một việc và 5 câu trắc nghiệm, làm xong hãy sang bài sau.
 
 ## Chọn ngách
 

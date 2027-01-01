@@ -1,0 +1,223 @@
+# Trắc nghiệm cuối mỗi bài. Khoá = id bài trong docs/index.md.
+# hoi: câu hỏi · chon: 2 tới 4 lựa chọn · dung: chữ của câu đúng (A, B, C, D) · vi_sao: giải thích hiện sau khi chấm.
+# Chỉ hỏi điều có trong bài. Đổi chỗ câu đúng giữa các câu, đừng để câu đúng luôn là câu dài nhất.
+
+chon-ngach:
+  - hoi: "Dòng nào là một ngách, không chỉ là một chủ đề?"
+    chon: ["Nấu ăn", "Ẩm thực Việt Nam", "Bữa tối nhanh cho người ở trọ chỉ có một cái bếp", "Video ngắn về các món ăn ngon ở khắp mọi nơi"]
+    dung: C
+    vi_sao: "Ngách gồm một nhóm người xem cụ thể và loại chuyện họ muốn xem đều đặn. Ba dòng kia chưa nói rõ làm cho ai."
+  - hoi: "Trong một ngách, chỉ các kênh rất lớn có view. Điều đó báo hiệu gì?"
+    chon: ["Người mới rất khó chen vào", "Ngách này không có người xem", "Chỉ cần làm video dài hơn là được", "Nên đăng nhiều video mỗi ngày"]
+    dung: A
+    vi_sao: "Ngách đáng làm là ngách mà kênh nhỏ vẫn có view."
+  - hoi: "Bạn viết thử 20 tiêu đề mà bí ở tiêu đề thứ 7. Hiểu thế nào cho đúng?"
+    chon: ["7 tiêu đề là đủ để mở kênh", "Nên nhờ AI viết nốt 13 tiêu đề rồi làm luôn", "YouTube không thích ngách này", "Ngách quá hẹp, hoặc bạn chưa đủ hiểu nó"]
+    dung: D
+    vi_sao: "Kênh cần nhiều video. Bí sớm là dấu hiệu nên xem lại ngách hoặc tìm hiểu thêm."
+  - hoi: "Muốn biết có người tìm chủ đề đó không, cách nhanh nhất trong bài là gì?"
+    chon: ["Hỏi bạn bè", "Gõ chủ đề vào ô tìm kiếm YouTube, xem các cụm gợi ý", "Đăng thử 10 video rồi chờ một tháng xem số liệu", "Xem chủ đề nào được trả quảng cáo cao"]
+    dung: B
+    vi_sao: "Cụm gợi ý cho thấy người ta đang gõ gì. Không có gợi ý nào thì có thể ít người quan tâm."
+  - hoi: "Vì sao không nên gộp ba chủ đề vào một kênh mới?"
+    chon: ["YouTube cấm làm vậy", "Kênh nhiều chủ đề thì không được bật kiếm tiền", "Người đến vì chủ đề này thường không xem chủ đề kia", "Không đặt được tên kênh"]
+    dung: C
+    vi_sao: "Người xem cũ không quan tâm video mới thì mỗi video lại phải tìm người xem từ đầu."
+
+soi-doi-thu:
+  - hoi: "Vì sao người mới nên học từ kênh nhỏ đang lên?"
+    chon: ["Kênh nhỏ dễ chép hơn", "View của kênh nhỏ thường là nhờ chính video đó", "Kênh lớn không cho người ngoài xem lượt view", "Kênh nhỏ luôn làm video hay hơn"]
+    dung: B
+    vi_sao: "Kênh lớn có view một phần nhờ người xem cũ, nên khó biết video có thật sự hút người hay không."
+  - hoi: "Video vượt trội của một kênh là gì?"
+    chon: ["Video dài nhất", "Video mới nhất", "Video có ảnh bìa đẹp nhất và được nhiều bình luận khen nhất trên kênh", "Video có lượt xem cao hơn hẳn các video khác của chính kênh đó"]
+    dung: D
+    vi_sao: "So trong cùng một kênh mới thấy video nào thật sự nổi bật."
+  - hoi: "Thứ nào nên học từ đối thủ?"
+    chon: ["Nhịp kể và cách mở đầu", "Nguyên kịch bản", "Giọng đọc và nhạc", "Ảnh bìa y hệt"]
+    dung: A
+    vi_sao: "Học cách làm thì được. Kịch bản, hình, nhạc, giọng và ảnh bìa là của họ."
+  - hoi: "Nhiều người cùng hỏi một câu dưới video của đối thủ. Nên làm gì?"
+    chon: ["Bỏ qua, đó là việc của họ", "Vào trả lời để kéo người về kênh mình", "Ghi lại, đó là ý tưởng video có sẵn", "Kết luận video đó dở"]
+    dung: C
+    vi_sao: "Câu hỏi lặp lại nghĩa là có người muốn biết mà chưa được trả lời đủ."
+  - hoi: "Kênh có nhiều view tổng, nhưng các video gần đây hầu như không ai xem. Khả năng nào đúng?"
+    chon: ["Kênh đang lên rất nhanh", "Kênh sống nhờ một video cũ", "Kênh vừa đổi tên", "Ngách này chắc chắn tốt"]
+    dung: B
+    vi_sao: "Vì vậy phải xem cả video gần đây, không chỉ nhìn tổng view hay số người đăng ký."
+
+tim-y-tuong:
+  - hoi: "Ý tưởng tốt phải trả lời được hai câu nào?"
+    chon: ["Làm mất bao lâu và tốn bao nhiêu tiền công cụ", "Dùng công cụ nào và đăng lúc mấy giờ", "Dài bao nhiêu phút và có nhạc gì", "Ai sẽ bấm vào và vì sao họ bấm hôm nay"]
+    dung: D
+    vi_sao: "Không rõ ai bấm và vì sao bấm thì video khó có người xem, dù làm đẹp."
+  - hoi: "Thấy một video vượt trội cùng ngách, cách dùng nào đúng?"
+    chon: ["Giữ chủ đề, đổi góc nhìn hoặc ví dụ", "Dịch lại nguyên video", "Giữ nguyên tiêu đề và ảnh bìa, đổi giọng đọc", "Tránh hẳn chủ đề đó"]
+    dung: A
+    vi_sao: "Chủ đề đã có người quan tâm. Phần của bạn là thêm góc nhìn hoặc ví dụ mới."
+  - hoi: "Câu nào KHÔNG nằm trong 3 câu hỏi để lọc ý tưởng?"
+    chon: ["Nói được ý tưởng trong một câu không?", "Kênh lớn đã làm chưa?", "Nghĩ ra ngay được ảnh bìa không?", "Mình có gì mới để thêm?"]
+    dung: B
+    vi_sao: "Kênh lớn làm rồi không có nghĩa là bạn không làm được. Điều cần xét là bạn thêm được gì mới."
+  - hoi: "Một ý tưởng trượt 1 trong 3 câu hỏi lọc. Nên làm gì?"
+    chon: ["Vẫn làm, vì qua được 2 câu", "Để AI quyết định", "Bỏ ý đó, lấy ý khác", "Làm video dài hơn để bù lại"]
+    dung: C
+    vi_sao: "Trượt câu nào thì bỏ. Lúc này mới chỉ là một dòng chữ nên bỏ rất rẻ."
+  - hoi: "Với video đầu tiên, suy nghĩ nào hợp lý?"
+    chon: ["Chờ tới khi có ý tưởng hoàn hảo", "Video đầu phải có thật nhiều view", "Chọn ý mình thích nhất rồi làm luôn, khỏi cần kiểm có ai tìm", "Chọn ý đủ tốt rồi làm, vì video đầu chủ yếu để học"]
+    dung: D
+    vi_sao: "Làm xong một video dạy bạn nhiều hơn là chờ. Nhưng vẫn nên kiểm xem có ai tìm chủ đề đó không."
+
+tieu-de-anh-bia:
+  - hoi: "Nên nghĩ tiêu đề và ảnh bìa lúc nào?"
+    chon: ["Trước khi viết kịch bản", "Sau khi dựng xong video", "Ngay trước lúc bấm đăng", "Sau khi có người xem góp ý"]
+    dung: A
+    vi_sao: "Không nghĩ ra cặp nào khiến người ta muốn bấm thì nên đổi ý tưởng, và lúc này đổi còn rẻ."
+  - hoi: "Vì sao phần quan trọng nên nằm ở đầu tiêu đề?"
+    chon: ["YouTube chỉ đọc 3 chữ đầu để xếp hạng", "Cho dễ viết hoa", "Điện thoại hay cắt mất phần cuối", "Để ảnh bìa bớt chữ"]
+    dung: C
+    vi_sao: "Phần cuối bị cắt thì người xem không thấy lý do để bấm."
+  - hoi: "Tiêu đề nào rõ người xem và rõ kết quả nhất?"
+    chon: ["Mẹo nấu ăn", "Bữa tối một nồi cho người ở trọ", "Cách nấu bữa tối nhanh", "Nấu ăn cùng mình nhé các bạn ơi"]
+    dung: B
+    vi_sao: "Đọc là biết video cho người ở trọ và kết quả là bữa tối nấu trong một nồi."
+  - hoi: "Chữ trên ảnh bìa nên thế nào?"
+    chon: ["Chép lại nguyên tiêu đề", "Càng nhiều thông tin càng tốt", "Luôn ghi tên kênh thật to để dễ nhớ", "Thật ít, và không lặp lại tiêu đề"]
+    dung: D
+    vi_sao: "Ảnh bìa và tiêu đề đứng cạnh nhau. Lặp lại là bỏ phí một chỗ để nói thêm."
+  - hoi: "Tiêu đề hứa quá tay thì thường xảy ra chuyện gì?"
+    chon: ["Người xem bấm vào rồi thoát ngay", "Không ai bấm vào", "Video bị xoá", "Người xem ở lại lâu hơn để tìm thứ được hứa"]
+    dung: A
+    vi_sao: "Họ không thấy thứ được hứa nên rời đi."
+
+kich-ban:
+  - hoi: "Việc duy nhất của phần mở đầu là gì?"
+    chon: ["Giới thiệu kênh và người làm", "Cho người xem thấy họ bấm đúng video và nên xem tiếp", "Xin đăng ký càng sớm càng tốt", "Tóm tắt hết nội dung để người xem biết trước kết quả"]
+    dung: B
+    vi_sao: "Lời chào, giới thiệu kênh và xin đăng ký đều để sau."
+  - hoi: "Câu mở đầu nào vào việc nhanh nhất?"
+    chon: ["Xin chào các bạn, chào mừng quay lại kênh.", "Hôm nay mình sẽ nói về bữa tối.", "Trước khi bắt đầu, nhớ đăng ký kênh và bật chuông nhé.", "Một cái nồi, một cái bếp, không có tủ lạnh."]
+    dung: D
+    vi_sao: "Câu này cho thấy ngay tình huống khó và khiến người ta muốn biết nấu kiểu gì."
+  - hoi: "Phần thân kịch bản nên đi theo nhịp nào?"
+    chon: ["Nêu câu hỏi nhỏ, trả lời, mở câu hỏi kế tiếp", "Nói hết ý chính rồi lặp lại lần nữa", "Để mọi câu trả lời ở cuối video", "Đọc một danh sách dài từ trên xuống cho đủ ý"]
+    dung: A
+    vi_sao: "Luôn còn một câu hỏi đang mở thì người xem có lý do ở lại."
+  - hoi: "Xoá thử một câu mà người nghe vẫn hiểu. Nên làm gì với câu đó?"
+    chon: ["Giữ lại cho video dài hơn", "Chuyển nó lên đầu", "Bỏ luôn", "Đọc câu đó nhanh hơn"]
+    dung: C
+    vi_sao: "Câu không thêm gì chỉ làm chậm video."
+  - hoi: "Khi nào nên kết thúc video?"
+    chon: ["Khi đủ 10 phút", "Khi đã trả đúng điều đã hứa", "Khi hết nhạc nền", "Sau khi kể thêm một chuyện khác cho đủ dài"]
+    dung: B
+    vi_sao: "Xong lời hứa là xong video. Kéo dài thêm chỉ khiến người xem rời đi."
+
+storyboard:
+  - hoi: "Storyboard là gì?"
+    chon: ["Bảng ghi lịch đăng video", "Ảnh bìa vẽ tay", "Danh sách cảnh: lời đi với hình gì, góc máy nào", "Bản kịch bản viết lại cho ngắn để đọc thành lời"]
+    dung: C
+    vi_sao: "Viết bằng chữ cũng được, không cần biết vẽ."
+  - hoi: "Vì sao nhân vật AI hay đổi mặt giữa các cảnh?"
+    chon: ["AI không tự nhớ cảnh trước", "Video quá ngắn", "Thiếu nhạc nền", "Kịch bản có quá nhiều lời thoại"]
+    dung: A
+    vi_sao: "Vì vậy cảnh nào cũng phải nhận cùng một mô tả và cùng ảnh mẫu."
+  - hoi: "Cho nhân vật một dấu riêng, như vết khâu ở tai, để làm gì?"
+    chon: ["Để nhân vật dễ thương hơn", "Để AI tạo hình nhanh và đỡ tốn lượt hơn", "Để khỏi cần ảnh mẫu", "Để nhìn là biết cảnh nào sai"]
+    dung: D
+    vi_sao: "Dấu riêng biến mất hoặc đổi chỗ là thấy ngay cảnh bị lệch."
+  - hoi: "Một cảnh bị lệch so với các cảnh còn lại. Nên làm gì?"
+    chon: ["Sửa ảnh mẫu cho giống cảnh đó", "Tạo lại đúng cảnh đó", "Tạo lại tất cả các cảnh", "Để nguyên, người xem không để ý"]
+    dung: B
+    vi_sao: "Ảnh mẫu đã duyệt thì khoá lại. Cảnh nào lệch thì chỉ làm lại cảnh đó."
+  - hoi: "Thông tin \"ánh sáng ấm, màu kem và đỏ, 3D hoạt hình\" thuộc phần nào của Character & Scene Bible?"
+    chon: ["Nhân vật", "Đạo cụ", "Phong cách", "Từng cảnh"]
+    dung: C
+    vi_sao: "Phong cách là kiểu hình, ánh sáng và màu dùng chung cho cả video."
+
+chin-buoc:
+  - hoi: "Khi nào được sang bước tiếp theo?"
+    chon: ["Khi đã dành đủ một ngày cho bước hiện tại", "Khi thấy chán bước hiện tại", "Lúc nào cũng được", "Khi đã có kết quả cần có của bước đó"]
+    dung: D
+    vi_sao: "Mỗi bước có một kết quả rõ ràng. Chưa có thì bước sau sẽ phải làm lại."
+  - hoi: "Vì sao nên sửa lỗi ngay từ kịch bản?"
+    chon: ["Sửa câu chữ rẻ hơn tạo lại cả cảnh", "Kịch bản không sửa được sau khi có giọng đọc", "AI chỉ đọc kịch bản một lần", "YouTube chấm điểm kịch bản"]
+    dung: A
+    vi_sao: "Càng về sau, mỗi lần sửa càng kéo theo nhiều thứ phải làm lại."
+  - hoi: "Ba chỗ nên dừng lại để duyệt là gì?"
+    chon: ["Sau ý tưởng, sau giọng, sau khi đăng", "Sau kịch bản, sau bộ ảnh mẫu, sau bản dựng", "Sau từng cảnh, sau khi thêm nhạc, sau phụ đề", "Chỉ một lần trước khi đăng"]
+    dung: B
+    vi_sao: "Đó là ba chỗ mà sai sót sẽ lan sang nhiều bước sau."
+  - hoi: "Việc nào phải xong trước khi tạo video từng cảnh?"
+    chon: ["Phụ đề", "Chỉnh nhịp", "Bộ ảnh mẫu đã duyệt", "File tiếng khớp cảnh"]
+    dung: C
+    vi_sao: "Tư liệu là bước 4, tạo video từng cảnh là bước 5. Giọng, phụ đề và chỉnh nhịp đến sau."
+  - hoi: "Vì sao video đầu tiên nên ngắn?"
+    chon: ["Video ngắn luôn được nhiều view hơn video dài", "Video dài không đăng được", "Để khỏi cần kịch bản", "Để đi hết được cả 9 bước một lần"]
+    dung: D
+    vi_sao: "Đi trọn một vòng giúp bạn biết mình yếu ở bước nào."
+
+giao-viec-ai:
+  - hoi: "Vì sao nên chia mỗi vai một việc?"
+    chon: ["Để dùng được nhiều model hơn", "Dễ biết sai ở đâu", "Để câu lệnh dài hơn", "AI bắt buộc phải có vai"]
+    dung: B
+    vi_sao: "Giao một lúc nhiều việc thì khó biết phần nào làm kết quả bị hỏng."
+  - hoi: "AI vừa viết xong kịch bản. Soát bằng cách nào tốt hơn?"
+    chon: ["Mở cuộc trò chuyện mới, chỉ đưa bản cuối", "Hỏi tiếp ngay trong cuộc đó: bài đã hay chưa?", "Bảo AI tự chấm 10 điểm", "Không cần soát"]
+    dung: A
+    vi_sao: "Đừng để vai viết tự soát bài của mình."
+  - hoi: "Câu \"Chỗ nào đang chậm?\" là của vai nào?"
+    chon: ["Phụ trách nhân vật", "Quay phim", "Dựng phim", "Phụ trách âm thanh"]
+    dung: C
+    vi_sao: "Dựng phim lo nhịp: cắt chỗ nào, giữ chỗ nào."
+  - hoi: "Làm một mình thì nên bắt đầu với 3 vai nào?"
+    chon: ["Quay phim, âm thanh, dựng phim", "Biên tập kịch bản, quay phim, phụ trách âm thanh", "Cả 8 vai cùng lúc", "Đạo diễn câu chuyện, phụ trách nhân vật, soát lỗi"]
+    dung: D
+    vi_sao: "Ba vai này lo chuyện kể, hình nhất quán và lỗi còn sót."
+  - hoi: "Trong mẫu giao việc, câu \"Không thêm số liệu mới\" để làm gì?"
+    chon: ["Để câu trả lời ngắn và dễ đọc hơn", "Ngăn AI tự bịa ra con số", "Để tiết kiệm token", "Vì video không được có số"]
+    dung: B
+    vi_sao: "Số AI tự thêm vào thường không có nguồn. Mọi con số trong video đều phải kiểm được."
+
+soat-truoc-dang:
+  - hoi: "Lần đầu xem lại bản dựng, nên xem thế nào?"
+    chon: ["Xem hết một lần như người lạ, không dừng", "Dừng lại sửa ngay mỗi khi thấy một lỗi nhỏ", "Chỉ xem đoạn đầu", "Tắt tiếng xem cho nhanh"]
+    dung: A
+    vi_sao: "Xem liền mạch mới thấy chỗ nào chán hoặc khó hiểu. Ghi lại giây đó, sửa sau."
+  - hoi: "Chấm theo 7 yếu tố thì sửa mục nào trước?"
+    chon: ["Mục dễ sửa nhất, để nhanh có bản mới", "Mục cuối cùng", "Sửa cả 7 mục cùng lúc", "Mục đầu tiên chưa ổn, tính từ 1 xuống 7"]
+    dung: D
+    vi_sao: "Danh sách xếp theo thứ tự nên lo trước."
+  - hoi: "Yếu tố nào đứng đầu trong 7 yếu tố?"
+    chon: ["Chuyển động, góc máy", "Giọng, âm thanh", "Câu chuyện, kịch bản", "Đóng gói, đăng"]
+    dung: C
+    vi_sao: "Hình đẹp không cứu được một câu chuyện không ai muốn xem tiếp."
+  - hoi: "Ba thứ nào phải nói cùng một chuyện?"
+    chon: ["Tên kênh, ảnh đại diện, mô tả", "Tiêu đề, ảnh bìa, 30 giây đầu", "Nhạc, phụ đề, giọng đọc", "Thẻ tag, mô tả, bình luận ghim"]
+    dung: B
+    vi_sao: "Người xem bấm vì tiêu đề và ảnh bìa, rồi 30 giây đầu phải cho họ thấy đúng điều đó."
+  - hoi: "Video có giọng làm bằng AI nghe như thật. Cần làm gì trước khi đăng?"
+    chon: ["Đọc quy định khai báo nội dung AI của YouTube", "Không cần làm gì", "Xoá hết phụ đề", "Chỉ đăng ở chế độ riêng tư trong tuần đầu tiên"]
+    dung: A
+    vi_sao: "Quy định có thể thay đổi, nên đọc bản hiện hành trên trang của YouTube."
+
+doc-so-lieu:
+  - hoi: "Nhiều lượt hiển thị nhưng CTR thấp. Xem lại thứ gì trước?"
+    chon: ["Đoạn kết video", "Nhạc nền", "Tiêu đề và ảnh bìa", "Độ dài video"]
+    dung: C
+    vi_sao: "Người ta đã thấy video mà không bấm, nên vấn đề nằm ở thứ họ thấy trước khi bấm."
+  - hoi: "Retention cho biết điều gì?"
+    chon: ["Bao nhiêu người thấy video", "Người xem bấm rồi có ở lại không", "Bao nhiêu người đăng ký sau khi xem", "Video kiếm được bao nhiêu tiền"]
+    dung: B
+    vi_sao: "Retention thấp thì mở đúng giây bị tụt mạnh và xem lại đoạn đó."
+  - hoi: "Nên so số liệu của một video với cái gì?"
+    chon: ["Video triệu view của kênh lớn", "Video của bạn bè", "Một con số chuẩn tìm trên mạng", "Các video khác của chính kênh mình, cùng khoảng thời gian sau khi đăng"]
+    dung: D
+    vi_sao: "Mỗi kênh có người xem khác nhau. So với chính mình mới biết đang tốt lên hay kém đi."
+  - hoi: "Video mới có rất ít lượt xem, CTR nhảy lên xuống mạnh. Nên làm gì?"
+    chon: ["Chờ thêm người xem rồi mới kết luận", "Đổi ảnh bìa ngay", "Xoá video đăng lại", "Đổi luôn chủ đề kênh cho kịp xu hướng"]
+    dung: A
+    vi_sao: "Ít lượt xem thì vài người bấm cũng làm con số thay đổi nhiều."
+  - hoi: "Vì sao mỗi lần chỉ nên đổi một thứ?"
+    chon: ["YouTube chỉ cho sửa một lần", "Để biết thay đổi nào có tác dụng", "Để đỡ mất công", "Vì đổi nhiều thứ sẽ bị YouTube giảm view"]
+    dung: B
+    vi_sao: "Đổi cùng lúc tiêu đề, độ dài và chủ đề thì không biết kết quả đến từ đâu."

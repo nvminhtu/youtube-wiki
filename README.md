@@ -4,7 +4,7 @@
 
 Đọc tại: https://nvminhtu.github.io/youtube-wiki/
 
-Cả wiki là **một trang**: `docs/index.md`.
+Cả wiki là **một trang**: `docs/index.md`. Trắc nghiệm cuối bài nằm ở `quiz.yml`.
 
 ## Thêm nội dung
 
@@ -15,7 +15,9 @@ Cả wiki là **một trang**: `docs/index.md`.
     - `muc`: đúng tên mục `##`. Đổi tên mục thì đổi cả ở đây.
     - `phut`: số phút đọc. `viec`: một việc để làm sau khi đọc.
     - `mo`: trang mở trong app, để trống được. Các tên dùng được ghi ngay trên danh sách.
-4. Đổi ngày `cap_nhat` ở đầu file, commit vào `main`. GitHub tự build và đăng.
+    - `icon`: tên file trong `docs/images/icons/`, để trống được.
+4. Bài mới thì thêm câu hỏi vào `quiz.yml`, khoá là `id` của bài. Sửa nội dung bài thì xem lại câu hỏi có còn đúng không.
+5. Đổi ngày `cap_nhat` ở đầu file, commit vào `main`. GitHub tự build và đăng.
 
 ## Lưu ý khi viết
 
@@ -23,6 +25,7 @@ Cả wiki là **một trang**: `docs/index.md`.
 - Chỉ dùng Markdown thường. App đọc trang qua `wiki.json` nên không hiểu các khối `!!!`, `???`, `===`. Build sẽ báo lỗi nếu có.
 - Không viết tiêu đề cấp 1 (`#`), tên trang lấy từ `title`.
 - Ảnh để ở `docs/images/`, chỉ dùng ảnh mình có quyền dùng.
+- Icon bài học lấy từ [Material Design Icons](https://github.com/Templarian/MaterialDesign) (giấy phép Apache 2.0), chỉ đổi màu.
 - Số liệu phải có nguồn và ngày đo.
 
 ## Xem thử trên máy
